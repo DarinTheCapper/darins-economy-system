@@ -127,7 +127,7 @@ public class Main {
                 buy(currentPlayer, price);
             }
 
-            // SERVER BANK
+            // S-Bank
             else if (parts[0].equalsIgnoreCase("s-bank")) {
                 System.out.println("Server Bank: " + serverBank);
             }
